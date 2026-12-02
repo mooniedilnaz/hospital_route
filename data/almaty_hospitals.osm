@@ -1,0 +1,2422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-12-02T18:43:27Z"/>
+
+  <node id="441032572" lat="43.2141951" lon="76.8965513">
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Dostarmed"/>
+  </node>
+  <node id="454115302" lat="43.2830259" lon="76.9899595">
+    <tag k="amenity" v="hospital"/>
+  </node>
+  <node id="636757295" lat="43.2632580" lon="76.9606241">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="33"/>
+    <tag k="addr:street" v="Жібек Жолы даңғылы"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Женская консультация №2"/>
+  </node>
+  <node id="698712401" lat="43.2537488" lon="76.9171425">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:street" v="Қожамқұлов көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Поликлиника НИИ Глазных болезней"/>
+  </node>
+  <node id="1001112948" lat="43.2195582" lon="76.9013805">
+    <tag k="amenity" v="hospital"/>
+  </node>
+  <node id="1074668525" lat="43.2442657" lon="76.9385039">
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Поликлиника МВД"/>
+  </node>
+  <node id="1367469384" lat="43.2455572" lon="76.9025891">
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="ГКП Региональный Диагностический Центр"/>
+  </node>
+  <node id="1650088993" lat="43.2643760" lon="76.9595365">
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Medical Assistance Group"/>
+    <tag k="opening_hours" v="Mo-Fr 08:00-20:00; Sa 09:00-16:00"/>
+    <tag k="phone" v="+77272599790"/>
+    <tag k="website" v="https://assistance.kz"/>
+  </node>
+  <node id="1849686773" lat="43.1980294" lon="76.8804056">
+    <tag k="addr:housenumber" v="10"/>
+    <tag k="addr:place" v="Орбита 4-й микрорайон"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="check_date" v="2022-11-26"/>
+    <tag k="emergency" v="no"/>
+    <tag k="internet_access" v="no"/>
+    <tag k="name" v="Орбита-Дент"/>
+    <tag k="wheelchair" v="limited"/>
+  </node>
+  <node id="1849688843" lat="43.1972695" lon="76.8815389">
+    <tag k="addr:housenumber" v="28В"/>
+    <tag k="addr:place" v="Орбита 2-й микрорайон"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="check_date" v="2022-11-25"/>
+    <tag k="name" v="Поликлиника"/>
+    <tag k="operator:type" v="government"/>
+  </node>
+  <node id="2388376790" lat="43.2327570" lon="76.9092268">
+    <tag k="amenity" v="hospital"/>
+    <tag k="fax" v="+7 (727) 274-11-56"/>
+    <tag k="name" v="Городской кожно-венерологический диспансер"/>
+    <tag k="phone" v="+7 (727) 274-11-56"/>
+    <tag k="website" v="https://www.03portal.kz/index.php?option=com_content&amp;task=view&amp;id=8202&amp;Itemid=119"/>
+  </node>
+  <node id="2409951696" lat="43.2411507" lon="76.9233711">
+    <tag k="amenity" v="hospital"/>
+    <tag k="check_date" v="2024-07-18"/>
+    <tag k="name" v="Казахский Научно-Исследовательский Университет Онкологии и Радиологии"/>
+  </node>
+  <node id="2639642352" lat="43.1885493" lon="76.8724616">
+    <tag k="amenity" v="hospital"/>
+    <tag k="email" v="info@privateclinic.kz"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Private Clinic"/>
+    <tag k="phone" v="+7(727)2-75-99-00"/>
+    <tag k="website" v="https://www.privateclinic.kz/"/>
+  </node>
+  <node id="2913267833" lat="43.2394824" lon="76.9094899">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="58А"/>
+    <tag k="addr:street" v="Абай даңғылы"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Клиника &quot;РАХАТ&quot;"/>
+  </node>
+  <node id="2927572629" lat="43.1981590" lon="76.8812350">
+    <tag k="addr:housenumber" v="29А"/>
+    <tag k="addr:place" v="Орбита 2-й микрорайон"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="check_date" v="2022-11-25"/>
+    <tag k="internet_access" v="no"/>
+    <tag k="name" v="Детская городская поликлиника № 4"/>
+    <tag k="opening_hours" v="Mo-Fr 08:00-20:00"/>
+    <tag k="operator:type" v="government"/>
+    <tag k="wheelchair" v="limited"/>
+  </node>
+  <node id="3191828663" lat="43.2251140" lon="76.9525092">
+    <tag k="amenity" v="clinic"/>
+    <tag k="check_date" v="2024-07-23"/>
+    <tag k="email" v="callcenter@interteach.kz"/>
+    <tag k="name" v="Interteach"/>
+    <tag k="opening_hours" v="24/7"/>
+    <tag k="operator" v="Interteach"/>
+    <tag k="phone" v="+7(727)3-200-200"/>
+    <tag k="website" v="https://www.interteach.kz/"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="3556027033" lat="43.2181595" lon="76.9239788">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="71/4"/>
+    <tag k="addr:street" v="Әл-Фараби даңғылы"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="emergency" v="no"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Медпункт"/>
+    <tag k="name:ru" v="Медпункт"/>
+    <tag k="operator" v="Поликлиника студентов города Алматы"/>
+    <tag k="operator:type" v="university"/>
+  </node>
+  <node id="3858943906" lat="43.2373024" lon="76.8256174">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Достар Мед"/>
+    <tag k="website" v="http://aksay.dostarmed.kz/"/>
+  </node>
+  <node id="4080208889" lat="43.2448735" lon="76.8558561">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Hak Medical"/>
+    <tag k="official_name" v="ТОО «Медицинский центр ХАК»"/>
+    <tag k="opening_hours" v="Mo-Fr 08:00-18:00; Sa 08:00-14:00"/>
+    <tag k="website" v="https://www.hakmedical.kz/"/>
+  </node>
+  <node id="4230625930" lat="43.2489579" lon="76.9390104">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Интертич"/>
+  </node>
+  <node id="4232986590" lat="43.2338867" lon="76.8352130">
+    <tag k="addr:housenumber" v="44А"/>
+    <tag k="addr:street" v="улица Маргулана"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Сункар"/>
+  </node>
+  <node id="4307894471" lat="43.2443183" lon="76.9251666">
+    <tag k="amenity" v="clinic"/>
+    <tag k="description" v="Клиника №1 КазНМУ им. С.Д. Асфендиярова"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Клиника №1 КазНМУ"/>
+    <tag k="website" v="https://kaznmu.kz/rus/%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0-%E2%84%961-%D0%BA%D0%B0%D0%B7%D0%BD%D0%BC%D1%83-%D0%B8%D0%BC-%D1%81-%D0%B4-%D0%B0%D1%81%D1%84%D0%B5%D0%BD%D0%B4%D0%B8%D1%8F%D1%80%D0%BE%D0%B2%D0%B0/"/>
+  </node>
+  <node id="4323663292" lat="43.3282914" lon="76.9534753">
+    <tag k="amenity" v="hospital"/>
+    <tag k="name" v="Городской родильный дом № 4"/>
+    <tag k="name:ru" v="Городской родильный дом № 4"/>
+  </node>
+  <node id="4343355542" lat="43.2292243" lon="76.9535572">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Интертич"/>
+  </node>
+  <node id="4415893789" lat="43.2326103" lon="76.8918200">
+    <tag k="addr:housenumber" v="160"/>
+    <tag k="addr:postcode" v="050060"/>
+    <tag k="addr:street" v="улица Катаева"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="email" v="info@amiraclinic.kz"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="internet_access" v="wlan"/>
+    <tag k="name" v="Amira"/>
+    <tag k="name:ru" v="Клиника пластической хирургии и косметологии AMIRA"/>
+    <tag k="opening_hours" v="Mo-Su 09:00-18:00"/>
+    <tag k="phone" v="+7 727 317 44 51;+7 727 275 15 95;+7 727 275 15 95(whatsapp)"/>
+    <tag k="website" v="https://amiraclinic.kz/"/>
+  </node>
+  <node id="4471404811" lat="43.2100462" lon="76.8435878">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Сункар"/>
+    <tag k="operator" v="Сункар"/>
+  </node>
+  <node id="4471504956" lat="43.2222746" lon="76.8940596">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="29"/>
+    <tag k="addr:street" v="улица Басенова"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="emergency" v="yes"/>
+    <tag k="name" v="Центр Неврологии и Реабилитации &quot;Aspasia&quot;.Блонская Ирина Николаевна - врач невролог"/>
+    <tag k="operator" v="Центр Неврологии и Реабилитации &quot;Aspasia&quot;."/>
+    <tag k="wheelchair" v="yes"/>
+  </node>
+  <node id="4489772091" lat="43.2088378" lon="76.8703507">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name:ru" v="Республиканский аллергоцентр"/>
+  </node>
+  <node id="4493523290" lat="43.2305185" lon="76.8406774">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Сункар"/>
+    <tag k="name:ru" v="Медицинский центр Сункар"/>
+    <tag k="opening_hours" v="Mo-Su 08:00-20:00"/>
+    <tag k="operator" v="Sunk at"/>
+  </node>
+  <node id="4525331261" lat="43.2497472" lon="76.8812290">
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Асар Медикус"/>
+  </node>
+  <node id="4526260513" lat="43.2525450" lon="76.8788784">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:street" v="Тұрғыт Озалы көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Клиника № 8"/>
+    <tag k="name:ru" v="Поликлиника"/>
+  </node>
+  <node id="4526554305" lat="43.2338240" lon="76.9383107">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="1"/>
+    <tag k="addr:street" v="Керемет микрорайон"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="КереMED+"/>
+    <tag k="opening_hours" v="Mo-Fr 09:00-18:00"/>
+    <tag k="phone" v="+77783686648"/>
+  </node>
+  <node id="4527578543" lat="43.2540048" lon="76.9281439">
+    <tag k="amenity" v="hospital"/>
+    <tag k="check_date" v="2023-07-03"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Қалалық кардиология орталығы"/>
+    <tag k="name:kk" v="Қалалық кардиология орталығы"/>
+    <tag k="name:ru" v="Городской кардиологический центр"/>
+    <tag k="wikidata" v="Q65172439"/>
+    <tag k="wikipedia" v="ru:Городской кардиологический центр (Алма-Ата)"/>
+  </node>
+  <node id="4527583922" lat="43.2522310" lon="76.9227580">
+    <tag k="amenity" v="hospital"/>
+    <tag k="name" v="Керуен-Medicus"/>
+  </node>
+  <node id="4529726489" lat="43.3048109" lon="76.8531023">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="22 калалык емхана"/>
+    <tag k="name:kk" v="22 калалык емхана"/>
+    <tag k="name:ru" v="Городская поликлиника 22"/>
+    <tag k="ref" v="22"/>
+  </node>
+  <node id="4578718790" lat="43.2208067" lon="76.8972530">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name:ru" v="медицинский центр сана"/>
+  </node>
+  <node id="4588665092" lat="43.2573379" lon="76.9179408">
+    <tag k="amenity" v="clinic"/>
+  </node>
+  <node id="4590223290" lat="43.2562108" lon="76.9462659">
+    <tag k="addr:housenumber" v="111"/>
+    <tag k="addr:street" v="улица Фурманова"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="email" v="info_furmanov111@interteach.kz"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name:en" v="Interteach"/>
+    <tag k="name:ru" v="Интертич"/>
+    <tag k="opening_hours" v="Mo-Fr 08:00-20:00; Sa 08:00-18:00"/>
+    <tag k="phone" v="+77272282800"/>
+    <tag k="website" v="https://www.interteach.kz/"/>
+  </node>
+  <node id="4866071121" lat="43.3211429" lon="76.9132238">
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name:ru" v="Тау Сункар"/>
+  </node>
+  <node id="4887485168" lat="43.2093176" lon="76.8403425">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Ай-Медикус"/>
+  </node>
+  <node id="5201564002" lat="43.2176729" lon="76.8803927">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="7Б"/>
+    <tag k="addr:postcode" v="A10P8C9"/>
+    <tag k="addr:street" v="Науаи көшесі"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="description" v="Клиника «SBSmed» - многопрофильный диагностическо-лечебный центр, оказывающий амбулаторную и хирургическую помощь населению. Клинико-диагностическая лаборатория проводит весь спектр анализов на современном оборудовании."/>
+    <tag k="email" v="sbsmed@mail.ru"/>
+    <tag k="emergency" v="no"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="healthcare:speciality" v="gynaecology;general;ophthalmology;orthopaedics;paediatrics;otolaryngology;urology;radiology;surgery;dermatology;neurology;cardiology;clinic;physiotherapy;dermatovenereology;trauma"/>
+    <tag k="name" v="SBS med"/>
+    <tag k="operator" v="SBS med"/>
+    <tag k="phone" v="+7 727 302 59 59, +7 727 302 60 00"/>
+    <tag k="website" v="https://sbsmed.kz/"/>
+    <tag k="wheelchair" v="yes"/>
+  </node>
+  <node id="5201586060" lat="43.2338253" lon="76.9377837">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="3к2"/>
+    <tag k="addr:street" v="микрорайон Керемет"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="description" v="Филиал клиники «SBSmed» - многопрофильный диагностическо-лечебный центр, оказывающий амбулаторную помощь населению"/>
+    <tag k="email" v="sbsmed@mail.ru"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="healthcare:speciality" v="general;gynaecology;ophthalmology;otolaryngology;paediatrics;urology;dermatology;neurology;cardiology;clinic;physiotherapy"/>
+    <tag k="name" v="Клиника &quot;SBS med&quot;"/>
+    <tag k="operator" v="SBS med"/>
+    <tag k="phone" v="+7 727 260 98 48, 260 98 58, 260 98 68"/>
+    <tag k="source" v="survey;local_knowledge;gps;aerial_imagery;streetlevel_imagery"/>
+    <tag k="start_date" v="2015"/>
+    <tag k="website" v="https://www.sbsmed.kz/"/>
+    <tag k="wheelchair" v="yes"/>
+  </node>
+  <node id="5237431421" lat="43.2671701" lon="76.9529319">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name:ru" v="детская поликлиника #1"/>
+  </node>
+  <node id="5238256736" lat="43.2284084" lon="76.9297757">
+    <tag k="amenity" v="hospital"/>
+    <tag k="check_date" v="2023-06-29"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="ICT Lab"/>
+  </node>
+  <node id="5242242239" lat="43.2361833" lon="76.9133403">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="295б"/>
+    <tag k="addr:street" v="Байзақов көшесі"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name:kk" v="Жұқпалы аурулар клиникалық ауруханасы"/>
+    <tag k="name:ru" v="Инфекционная клиническая больница"/>
+  </node>
+  <node id="5440978734" lat="43.2607457" lon="76.9323921">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="130"/>
+    <tag k="addr:street" v="Жібек Жолы даңғылы"/>
+    <tag k="addr:unit" v="450"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Focus"/>
+  </node>
+  <node id="6057275988" lat="43.2449750" lon="76.8942551">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="66Б"/>
+    <tag k="addr:street" v="Гагарин даңғылы"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="check_date" v="2024-07-29"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Научо-диагностический центр &quot;Тау&quot;"/>
+    <tag k="operator" v="Тау"/>
+  </node>
+  <node id="6057555988" lat="43.2470351" lon="76.8940291">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="46"/>
+    <tag k="addr:postcode" v="050009"/>
+    <tag k="addr:street" v="Гагарин даңғылы"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Международный центр охраны зрения"/>
+    <tag k="opening_hours" v="Mo-Fr 09:00-18:00"/>
+    <tag k="operator:type" v="business"/>
+    <tag k="wheelchair" v="yes"/>
+  </node>
+  <node id="6235477185" lat="43.2623880" lon="76.9152051">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Городская поликлиника № 5"/>
+    <tag k="name:ru" v="Городская поликлиника 5"/>
+    <tag k="opening_hours" v="Mo-Fr 08:00-20:00; Sa 09:00-15:00"/>
+  </node>
+  <node id="6235477285" lat="43.2623511" lon="76.9148999">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name:ru" v="Гепатологический центр"/>
+    <tag k="opening_hours" v="Mo-Fr 08:00-20:00; Sa 09:00-14:00"/>
+  </node>
+  <node id="6396020385" lat="43.2405570" lon="76.9287729">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Дарус"/>
+    <tag k="name:ru" v="медицинский центр пластиковой и лазерной хирургии Дарус"/>
+    <tag k="website" v="https://www.darus.kz/"/>
+  </node>
+  <node id="6517379128" lat="43.2474105" lon="76.9150345">
+    <tag k="addr:housenumber" v="235 A-1"/>
+    <tag k="addr:street" v="Mukanov St."/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="description" v="International Medical Center"/>
+    <tag k="name" v="IMC Mukanova"/>
+    <tag k="opening_hours" v="Mo-Fr 08:30-17:30"/>
+    <tag k="phone" v="(727) 378-64-64"/>
+    <tag k="website" v="https://imcalmaty.kz"/>
+  </node>
+  <node id="6651028409" lat="43.2600807" lon="76.9603159">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="30"/>
+    <tag k="addr:street" v="улица Абдулинных"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="On Clinic"/>
+  </node>
+  <node id="6673237186" lat="43.2431668" lon="76.9280611">
+    <tag k="amenity" v="hospital"/>
+    <tag k="internet_access" v="wlan"/>
+    <tag k="name:en" v="American Medical Center"/>
+  </node>
+  <node id="6684748687" lat="43.2292700" lon="76.9310082">
+    <tag k="amenity" v="clinic"/>
+  </node>
+  <node id="6696441485" lat="43.2210180" lon="76.8986489">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name:ru" v="Центр периантологии и детской хирургии клинко- диагностическое отделение"/>
+  </node>
+  <node id="6984359418" lat="43.2182682" lon="76.8409149">
+    <tag k="addr:postcode" v="050063"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="email" v="info@rklinik.kz"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Рахат"/>
+    <tag k="name:en" v="Rahat"/>
+    <tag k="name:ru" v="Рахат"/>
+    <tag k="opening_hours" v="Mo-Fr 08:00-20:00; Sa 08:00-15:00"/>
+    <tag k="phone" v="+77273906030"/>
+    <tag k="website" v="https://rklinik.kz"/>
+  </node>
+  <node id="7210426439" lat="43.2394923" lon="76.9094189">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="58А"/>
+    <tag k="addr:postcode" v="050008"/>
+    <tag k="addr:street" v="Абай даңғылы"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="dentist"/>
+    <tag k="name" v="Рахат"/>
+    <tag k="operator" v="Рахат"/>
+  </node>
+  <node id="7217483585" lat="43.2626169" lon="76.9472289">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="internet_access" v="wlan"/>
+    <tag k="name:en" v="FenixMed"/>
+    <tag k="opening_hours" v="Mo-Fr 09:00-18:00; Sa 09:00-13:00"/>
+    <tag k="phone" v="+77009780303"/>
+  </node>
+  <node id="9587422417" lat="43.2681588" lon="76.9545759">
+    <tag k="amenity" v="clinic"/>
+  </node>
+  <node id="9796663440" lat="43.2646982" lon="76.9388038">
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Национальный научный центр хирургии им. А.Н. Сызганова"/>
+  </node>
+  <node id="9812154312" lat="43.2131461" lon="76.9402768">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Esentai Clinic"/>
+  </node>
+  <node id="9812154315" lat="43.2140210" lon="76.9398504">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Esentai Clinic"/>
+  </node>
+  <node id="10003562020" lat="43.2279975" lon="76.9068998">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name:en" v="On Clinic"/>
+  </node>
+  <node id="10066688217" lat="43.2498115" lon="76.9199396">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name:en" v="Visual Diagnostic"/>
+  </node>
+  <node id="10066688317" lat="43.2495191" lon="76.9205420">
+    <tag k="amenity" v="hospital"/>
+  </node>
+  <node id="10066688318" lat="43.2499021" lon="76.9204993">
+    <tag k="amenity" v="hospital"/>
+  </node>
+  <node id="10066688417" lat="43.2498087" lon="76.9200529">
+    <tag k="amenity" v="hospital"/>
+  </node>
+  <node id="10536566409" lat="43.3021099" lon="76.9297965">
+    <tag k="amenity" v="clinic"/>
+  </node>
+  <node id="10683671437" lat="43.2342795" lon="76.8577415">
+    <tag k="amenity" v="clinic"/>
+    <tag k="contact:instagram" v="https://www.instagram.com/immunodiagnostika.almaty/"/>
+    <tag k="contact:whatsapp" v="+7 747 4351247"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Иммунодиагностика"/>
+  </node>
+  <node id="10917742805" lat="43.2171701" lon="76.9296014">
+    <tag k="addr:housenumber" v="116/1 E1A"/>
+    <tag k="addr:postcode" v="050044"/>
+    <tag k="addr:street" v="әл-Фараби даңғылы"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="email" v="ngc_kz@gmail.com"/>
+    <tag k="int_name" v="«Jaña urpaq klïnïkası» xalıqaralıq reprodwkcïya ortalığı – NGC"/>
+    <tag k="internet_access" v="wlan"/>
+    <tag k="name" v="«Жаңа ұрпақ клиникасы» халықаралық репродукция орталығы – NGC"/>
+    <tag k="name:en" v="International Fertility Center &quot;New Generation Clinic&quot; - NGC"/>
+    <tag k="name:kk" v="«Жаңа ұрпақ клиникасы» халықаралық репродукция орталығы – NGC"/>
+    <tag k="name:ru" v="Международный центр репродукции &quot;New generation clinic&quot; - NGC"/>
+    <tag k="opening_hours" v="Su-Th 08:00-17:00"/>
+    <tag k="phone" v="+77010990990"/>
+    <tag k="website" v="https://ngc.kz/"/>
+  </node>
+  <node id="10968506409" lat="43.2665543" lon="76.9534538">
+    <tag k="amenity" v="hospital"/>
+    <tag k="name:ru" v="Ваш милый доктор"/>
+  </node>
+  <node id="10970209705" lat="43.2851013" lon="76.9845046">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name:ru" v="Сункар Детская поликлиника"/>
+  </node>
+  <node id="11007841507" lat="43.2626340" lon="76.9189283">
+    <tag k="amenity" v="clinic"/>
+    <tag k="contact:facebook" v="https://facebook.com/deti.indigo.74"/>
+    <tag k="contact:instagram" v="https://instagram.com/deti_indigo_kz"/>
+    <tag k="contact:ok" v="https://ok.ru/niidetiindigo"/>
+    <tag k="contact:phone" v="+7 700 245 5265;+7 727 312 3868"/>
+    <tag k="contact:vk" v="https://vk.com/detiindigo74"/>
+    <tag k="contact:website" v="https://almaty-deti-indigo.kz"/>
+    <tag k="name" v="Дети Индиго"/>
+    <tag k="opening_hours" v="Mo-Su 08:00-21:00"/>
+  </node>
+  <node id="11007841509" lat="43.2646594" lon="76.9379693">
+    <tag k="amenity" v="clinic"/>
+    <tag k="contact:email" v="almaty@nova-med.kz"/>
+    <tag k="contact:facebook" v="https://facebook.com/novamedkz"/>
+    <tag k="contact:instagram" v="https://instagram.com/novamedkz"/>
+    <tag k="contact:phone" v="+7 700 400 3333"/>
+    <tag k="contact:website" v="https://nova-med.kz/"/>
+    <tag k="name" v="Nova"/>
+    <tag k="opening_hours" v="Mo-Su 08:00-20:00"/>
+  </node>
+  <node id="11127120273" lat="43.2510749" lon="76.9129026">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="level" v="1"/>
+    <tag k="name" v="Sunshine медицинский центр"/>
+    <tag k="name:en" v="Sunshine"/>
+  </node>
+  <node id="11255225480" lat="43.2498077" lon="76.9499560">
+    <tag k="amenity" v="clinic"/>
+    <tag k="contact:email" v="kazakhistan@acibadem.com.tr"/>
+    <tag k="contact:facebook" v="https://www.facebook.com/acibademrussian"/>
+    <tag k="contact:instagram" v="https://www.instagram.com/acibadem.russian"/>
+    <tag k="contact:phone" v="+7 7272 72 31 16;+7 778 638 2200"/>
+    <tag k="contact:website" v="https://acibadem.com.ru"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Acibadem"/>
+    <tag k="opening_hours" v="Mo-Fr 09:00-18:00"/>
+    <tag k="operator" v="Acibadem Sağlık Hizmetleri ve Ticaret A.S"/>
+  </node>
+  <node id="11548516669" lat="43.2393468" lon="76.8722651">
+    <tag k="amenity" v="hospital"/>
+    <tag k="name:ru" v="Биоритм"/>
+  </node>
+  <node id="11978311162" lat="43.2196222" lon="76.9216493">
+    <tag k="amenity" v="clinic"/>
+    <tag k="check_date" v="2024-06-13"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="healthcare:speciality" v="general"/>
+    <tag k="internet_access" v="no"/>
+    <tag k="level" v="0"/>
+    <tag k="source" v="survey"/>
+    <tag k="wheelchair" v="limited"/>
+  </node>
+  <node id="12080579766" lat="43.2667837" lon="76.9421907">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="HomeMed Clinic"/>
+    <tag k="opening_hours" v="Mo-Sa 08:00-18:00"/>
+  </node>
+  <node id="12518757059" lat="43.2103326" lon="76.9496549">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Angio service"/>
+    <tag k="website" v="https://angioservice.kz"/>
+  </node>
+  <node id="12518757060" lat="43.2107764" lon="76.9499539">
+    <tag k="amenity" v="hospital"/>
+    <tag k="name" v="Erensau"/>
+    <tag k="website" v="https://erensau.kz"/>
+  </node>
+  <node id="12762204949" lat="43.3130255" lon="76.9920046">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Дәрігерлік Амбулатория"/>
+    <tag k="operator" v="ДСМ ҚР"/>
+    <tag k="operator:type" v="public"/>
+  </node>
+  <node id="12820437012" lat="43.2333239" lon="76.9250560">
+    <tag k="amenity" v="clinic"/>
+    <tag k="check_date" v="2025-02-07"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Городская Поликлиника N 7"/>
+    <tag k="wheelchair" v="limited"/>
+  </node>
+  <node id="12850995484" lat="43.2415118" lon="76.9283159">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Kim's clinic"/>
+  </node>
+  <node id="12857075123" lat="43.2423887" lon="76.9407924">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Arumed"/>
+  </node>
+  <node id="12888547891" lat="43.2405876" lon="76.9448017">
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Happy family clinic"/>
+  </node>
+  <node id="13352639601" lat="43.2510602" lon="76.9596903">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="51/78"/>
+    <tag k="addr:postcode" v="050000"/>
+    <tag k="addr:street" v="Қабанбай батыр көшесі"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="contact:facebook" v="https://www.facebook.com/dr.di.cosmetology"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="healthcare:speciality" v="dermatology"/>
+    <tag k="level" v="1"/>
+    <tag k="mobile" v="+77075550595"/>
+    <tag k="name" v="Dr Di Cosmetology"/>
+    <tag k="official_name" v="Dr Di Cosmetology"/>
+    <tag k="opening_hours" v="Mo-Su 09:00-21:00"/>
+    <tag k="operator" v="Dr Di Cosmetology"/>
+    <tag k="operator:type" v="public"/>
+    <tag k="short_name" v="DD Cosmetology"/>
+  </node>
+  <node id="13534434627" lat="43.2468314" lon="76.8942244">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="50"/>
+    <tag k="addr:postcode" v="050009"/>
+    <tag k="addr:street" v="Гагарин даңғылы"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="healthcare:speciality" v="general"/>
+    <tag k="name" v="Medilogic"/>
+    <tag k="operator" v="Медиолоджик"/>
+    <tag k="operator:type" v="business"/>
+  </node>
+  <node id="13606936366" lat="43.2469660" lon="76.8940578">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="46"/>
+    <tag k="addr:postcode" v="050009"/>
+    <tag k="addr:street" v="Гагарин даңғылы"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="healthcare:speciality" v="neurology"/>
+    <tag k="name" v="Neuro Rehab Clinic"/>
+    <tag k="opening_hours" v="Mo-Fr 09:00-18:00"/>
+    <tag k="operator:type" v="business"/>
+    <tag k="wheelchair" v="yes"/>
+  </node>
+  <node id="13606936367" lat="43.2469901" lon="76.8941614">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="46"/>
+    <tag k="addr:postcode" v="050009"/>
+    <tag k="addr:street" v="Гагарин даңғылы"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="healthcare:speciality" v="otolaryngology"/>
+    <tag k="name" v="Лор-clinic"/>
+    <tag k="opening_hours" v="Mo-Fr 09:00-18:00"/>
+    <tag k="operator:type" v="business"/>
+    <tag k="wheelchair" v="yes"/>
+  </node>
+  <node id="13793841556" lat="43.2481320" lon="76.9352887">
+    <tag k="amenity" v="clinic"/>
+    <tag k="instagram" v="https://www.instagram.com/alclinic"/>
+    <tag k="mobile" v="+77012421001"/>
+    <tag k="name" v="Al-clinic"/>
+    <tag k="opening_hours" v="Mo-Sa 09:00-19:00"/>
+    <tag k="phone" v="+77272221001"/>
+    <tag k="website" v="https://al-clinic.kz/"/>
+  </node>
+  <node id="13829080901" lat="43.2391469" lon="76.8830281">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Asmed"/>
+  </node>
+  <node id="13835497032" lat="43.2504196" lon="76.9090430">
+    <tag k="amenity" v="hospital"/>
+    <tag k="contact:whatsapp" v="+77716210515"/>
+    <tag k="email" v="info@internaclinic.kz"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Interna Clinic"/>
+    <tag k="opening_hours" v="Mo-Fr 08:00-21:00; Sa-Su 09:00-17:00"/>
+    <tag k="phone" v="+77059263205"/>
+    <tag k="website" v="https://internaclinic.kz"/>
+  </node>
+  <node id="13835599223" lat="43.2078183" lon="76.8958732">
+    <tag k="amenity" v="clinic"/>
+    <tag k="contact:whatsapp" v="+77079191818"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Хороший доктор"/>
+    <tag k="opening_hours" v="Mo-Fr 08:00-20:00; Sa 09:00-18:00; Su 10:00-17:00"/>
+    <tag k="phone" v="+77079191818"/>
+    <tag k="website" v="https://gooddoc.kz"/>
+  </node>
+  <node id="13835849470" lat="43.2551031" lon="76.9192043">
+    <tag k="amenity" v="clinic"/>
+    <tag k="contact:whatsapp" v="+77006757951"/>
+    <tag k="email" v="cardiosalmaty@gmail.com"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="healthcare:speciality" v="cardiology"/>
+    <tag k="name" v="Cardios"/>
+    <tag k="opening_hours" v="Mo-Fr 09:00-18:00"/>
+    <tag k="phone" v="+77006757951"/>
+    <tag k="website" v="https://cardios.kz"/>
+  </node>
+  <node id="13840362401" lat="43.2546742" lon="76.8871069">
+    <tag k="addr:housenumber" v="37В"/>
+    <tag k="addr:street" v="Розыбакиев көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="name:ru" v="Эмир мед"/>
+  </node>
+  <node id="14019867722" lat="43.2094968" lon="76.8987339">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="76"/>
+    <tag k="addr:postcode" v="050060"/>
+    <tag k="addr:street" v="Ермек Серкебаев даңғылы"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="contact:instagram" v="https://instagram.com/dvc_centre"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="healthcare:speciality" v="dermatovenereology;cosmetology"/>
+    <tag k="mobile" v="+7 747 2504224"/>
+    <tag k="name" v="DVC"/>
+    <tag k="opening_hours" v="Mo-Fr 09:00-18:00; Sa 10:00-14:00"/>
+    <tag k="phone" v="+7 727 2321111"/>
+  </node>
+  <node id="14230540401" lat="43.2133231" lon="76.9024252">
+    <tag k="addr:housenumber" v="275А"/>
+    <tag k="addr:street" v="улица Жарокова"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="check_date" v="2026-09-29"/>
+    <tag k="contact:facebook" v="aclinic.almaty"/>
+    <tag k="contact:instagram" v="aclinicalmaty"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="internet_access" v="wlan"/>
+    <tag k="name" v="A Clinic"/>
+    <tag k="phone" v="+77272404041;+77272404042;+77272404043;+77042402525"/>
+    <tag k="website" v="http://aclinicalmaty.kz"/>
+  </node>
+  <node id="14251391195" lat="43.2099060" lon="76.9022146">
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="3A"/>
+    <tag k="addr:place" v="Алмагүл"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="healthcare:speciality" v="gynaecology;abortion"/>
+    <tag k="mobile" v="+7 747 5270718"/>
+    <tag k="name" v="Релайф"/>
+    <tag k="website" v="https://relife.kz"/>
+  </node>
+  <node id="14293319417" lat="43.2414375" lon="76.8891091">
+    <tag k="amenity" v="clinic"/>
+    <tag k="check_date" v="2026-10-17"/>
+    <tag k="healthcare" v="clinic"/>
+  </node>
+  <way id="27064507">
+    <center lat="43.2436663" lon="76.8899030"/>
+    <nd ref="296940100"/>
+    <nd ref="296940121"/>
+    <nd ref="296940127"/>
+    <nd ref="296940105"/>
+    <nd ref="11627446243"/>
+    <nd ref="296940100"/>
+    <tag k="addr:housenumber" v="74"/>
+    <tag k="addr:street" v="Розыбакиев көшесі"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Городская поликлиника №3"/>
+  </way>
+  <way id="27484523">
+    <center lat="43.3212530" lon="76.9158071"/>
+    <nd ref="2375266881"/>
+    <nd ref="8377558289"/>
+    <nd ref="8377558290"/>
+    <nd ref="8377558291"/>
+    <nd ref="8377558292"/>
+    <nd ref="8377558294"/>
+    <nd ref="8377558293"/>
+    <nd ref="301742772"/>
+    <nd ref="301742764"/>
+    <nd ref="1998276723"/>
+    <nd ref="2375266881"/>
+    <tag k="addr:housenumber" v="87"/>
+    <tag k="addr:place" v="Айнабулак 3-й микрорайон"/>
+    <tag k="addr:suburb" v="Айнабулак 3-й микрорайон"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="building" v="yes"/>
+    <tag k="fixme" v="add &quot;addr:street&quot;"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="int_name" v="№11 qalalıq emxana"/>
+    <tag k="name" v="№11 қалалық емхана"/>
+    <tag k="name:kk" v="№11 қалалық емхана"/>
+    <tag k="name:ru" v="Городская Поликлиника №11"/>
+  </way>
+  <way id="41520070">
+    <center lat="43.2313290" lon="76.8902193"/>
+    <nd ref="508417924"/>
+    <nd ref="508417925"/>
+    <nd ref="508417660"/>
+    <nd ref="508417657"/>
+    <nd ref="508417924"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="105Б"/>
+    <tag k="addr:street" v="Розыбакиев көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="8"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Medical Park"/>
+    <tag k="opening_hours" v="Mo-Fr 08:00-17:00; Sa 09:00-13:00"/>
+    <tag k="wheelchair" v="yes"/>
+  </way>
+  <way id="50655476">
+    <center lat="43.2608360" lon="76.9330420"/>
+    <nd ref="645025261"/>
+    <nd ref="645025145"/>
+    <nd ref="645025160"/>
+    <nd ref="6404702004"/>
+    <nd ref="6404702003"/>
+    <nd ref="6404702002"/>
+    <nd ref="6404702005"/>
+    <nd ref="645025263"/>
+    <nd ref="645025261"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="128"/>
+    <tag k="addr:street" v="Жібек Жолы даңғылы"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Детская поликлиника №1"/>
+  </way>
+  <way id="50876711">
+    <center lat="43.2546683" lon="76.9290983"/>
+    <nd ref="648787151"/>
+    <nd ref="648787152"/>
+    <nd ref="648787117"/>
+    <nd ref="648787116"/>
+    <nd ref="7637910965"/>
+    <nd ref="2544570599"/>
+    <nd ref="2544570598"/>
+    <nd ref="2544570582"/>
+    <nd ref="2544570575"/>
+    <nd ref="2544570563"/>
+    <nd ref="2544570559"/>
+    <nd ref="2544570571"/>
+    <nd ref="2544570561"/>
+    <nd ref="2544570569"/>
+    <nd ref="2544570564"/>
+    <nd ref="2544570557"/>
+    <nd ref="7637910956"/>
+    <nd ref="2544570555"/>
+    <nd ref="2544570562"/>
+    <nd ref="2544570577"/>
+    <nd ref="2544570573"/>
+    <nd ref="2544570579"/>
+    <nd ref="648787095"/>
+    <nd ref="2544570588"/>
+    <nd ref="2544570595"/>
+    <nd ref="2544570600"/>
+    <nd ref="2544570590"/>
+    <nd ref="2544570592"/>
+    <nd ref="2544570602"/>
+    <nd ref="2544570603"/>
+    <nd ref="2544570596"/>
+    <nd ref="2544570601"/>
+    <nd ref="648787114"/>
+    <nd ref="648787119"/>
+    <nd ref="648787121"/>
+    <nd ref="648787112"/>
+    <nd ref="648787151"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="93"/>
+    <tag k="addr:housenumber2" v="41"/>
+    <tag k="addr:street" v="Төле Би көшесі"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="building" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="ҚШЖЖА"/>
+    <tag k="name:ru" v="БСМП"/>
+  </way>
+  <way id="51008094">
+    <center lat="43.2468436" lon="76.9437103"/>
+    <nd ref="650386275"/>
+    <nd ref="11014507361"/>
+    <nd ref="11014507360"/>
+    <nd ref="11031863507"/>
+    <nd ref="11014507359"/>
+    <nd ref="11014507362"/>
+    <nd ref="13584755778"/>
+    <nd ref="2591206948"/>
+    <nd ref="650386279"/>
+    <nd ref="650386267"/>
+    <nd ref="10554117920"/>
+    <nd ref="10554117919"/>
+    <nd ref="650386271"/>
+    <nd ref="13584755776"/>
+    <nd ref="650386275"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="15"/>
+    <tag k="addr:street" v="улица Байсетова"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="hospital"/>
+    <tag k="check_date" v="2023-07-08"/>
+    <tag k="healthcare" v="clinic"/>
+  </way>
+  <way id="51337272">
+    <center lat="43.2326551" lon="76.9089598"/>
+    <nd ref="655139143"/>
+    <nd ref="12348973456"/>
+    <nd ref="655139149"/>
+    <nd ref="655139146"/>
+    <nd ref="655139147"/>
+    <nd ref="655139143"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="1"/>
+    <tag k="addr:street" v="улица Мустафы Озтюрка"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="2"/>
+    <tag k="healthcare" v="clinic"/>
+  </way>
+  <way id="51917652">
+    <center lat="43.2016527" lon="76.8767302"/>
+    <nd ref="662358265"/>
+    <nd ref="3812481135"/>
+    <nd ref="662358553"/>
+    <nd ref="662358550"/>
+    <nd ref="662358267"/>
+    <nd ref="662358265"/>
+    <tag k="addr:housenumber" v="12"/>
+    <tag k="addr:street" v="улица Торайгырова"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="5"/>
+    <tag k="check_date" v="2023-02-09"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="healthcare:speciality" v="general"/>
+    <tag k="name" v="№4, Поликлиника"/>
+    <tag k="operator:type" v="government"/>
+    <tag k="roof:colour" v="#1a5fb4"/>
+  </way>
+  <way id="51979986">
+    <center lat="43.2504524" lon="76.8752783"/>
+    <nd ref="662846459"/>
+    <nd ref="7802987988"/>
+    <nd ref="662846537"/>
+    <nd ref="662846551"/>
+    <nd ref="7802987989"/>
+    <nd ref="662846464"/>
+    <nd ref="662846466"/>
+    <nd ref="662846552"/>
+    <nd ref="662846467"/>
+    <nd ref="662846465"/>
+    <nd ref="7802987990"/>
+    <nd ref="662846461"/>
+    <nd ref="662846462"/>
+    <nd ref="662846463"/>
+    <nd ref="662846460"/>
+    <nd ref="662846459"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="249"/>
+    <tag k="addr:street" v="Төле Би көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="3"/>
+    <tag k="healthcare" v="clinic"/>
+  </way>
+  <way id="53146337">
+    <center lat="43.2256017" lon="76.8389590"/>
+    <nd ref="672601704"/>
+    <nd ref="8418750855"/>
+    <nd ref="8418750852"/>
+    <nd ref="8418750854"/>
+    <nd ref="8418750856"/>
+    <nd ref="672601705"/>
+    <nd ref="672601706"/>
+    <nd ref="672601707"/>
+    <nd ref="672601704"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="59"/>
+    <tag k="addr:place" v="Аксай 4-й микрорайон"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Тау-Сункар, МедЦентр"/>
+  </way>
+  <way id="110555521">
+    <center lat="43.2210942" lon="76.9025003"/>
+    <nd ref="1262273153"/>
+    <nd ref="1262273394"/>
+    <nd ref="1262273407"/>
+    <nd ref="1262273064"/>
+    <nd ref="1262273153"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="210"/>
+    <tag k="addr:street" v="Жароков көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="ҚР ҚМ Орталық әскери емханасы"/>
+    <tag k="operator" v="ҚР ҚМ / ДСМ"/>
+    <tag k="operator:type" v="military"/>
+  </way>
+  <way id="123065498">
+    <center lat="43.2851730" lon="76.9858713"/>
+    <nd ref="1373550862"/>
+    <nd ref="13123457248"/>
+    <nd ref="1373550855"/>
+    <nd ref="1373550858"/>
+    <nd ref="1373550863"/>
+    <nd ref="1373550862"/>
+    <tag k="addr:housenumber" v="4А"/>
+    <tag k="addr:street" v="Кульжинский тракт"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="2"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Сункар"/>
+  </way>
+  <way id="147672155">
+    <center lat="43.2324366" lon="76.8559562"/>
+    <nd ref="1608769711"/>
+    <nd ref="3023412221"/>
+    <nd ref="1608802125"/>
+    <nd ref="1608769733"/>
+    <nd ref="1608769740"/>
+    <nd ref="1608769710"/>
+    <nd ref="1608769722"/>
+    <nd ref="1608769714"/>
+    <nd ref="1608769744"/>
+    <nd ref="14416307745"/>
+    <nd ref="1608769725"/>
+    <nd ref="14349684715"/>
+    <nd ref="1608769718"/>
+    <nd ref="1608769729"/>
+    <nd ref="1608769747"/>
+    <nd ref="1608769711"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="barrier" v="fence"/>
+    <tag k="description" v="Детская городская клиническая больница №2"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Детская городская клиническая больница №2"/>
+    <tag k="short_name" v="ДГКБ №2"/>
+  </way>
+  <way id="153343320">
+    <center lat="43.2075351" lon="76.8357119"/>
+    <nd ref="1660508424"/>
+    <nd ref="1660508496"/>
+    <nd ref="1660508666"/>
+    <nd ref="1660508395"/>
+    <nd ref="1660508424"/>
+    <tag k="addr:housenumber" v="13"/>
+    <tag k="addr:street" v="улица Яссауи"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="5"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Корея медицина орталығы Алматы"/>
+    <tag k="name:en" v="Korean Medical Center Almaty"/>
+    <tag k="name:kk" v="Корея медицина орталығы Алматы"/>
+  </way>
+  <way id="171904536">
+    <center lat="43.2249344" lon="76.9312519"/>
+    <nd ref="1828703716"/>
+    <nd ref="1828703718"/>
+    <nd ref="1828703722"/>
+    <nd ref="4560788683"/>
+    <nd ref="4560788685"/>
+    <nd ref="4560788684"/>
+    <nd ref="1828703716"/>
+    <tag k="addr:housenumber" v="23"/>
+    <tag k="addr:street" v="улица Попова"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="2"/>
+    <tag k="name" v="Поликлиника №12"/>
+  </way>
+  <way id="174613009">
+    <center lat="43.2343973" lon="76.8468592"/>
+    <nd ref="1852727050"/>
+    <nd ref="1852727052"/>
+    <nd ref="1852727056"/>
+    <nd ref="1852727062"/>
+    <nd ref="1852727061"/>
+    <nd ref="1852727063"/>
+    <nd ref="1852727060"/>
+    <nd ref="1852727050"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="barrier" v="fence"/>
+    <tag k="healthcare" v="hospital"/>
+  </way>
+  <way id="196905230">
+    <center lat="43.2251944" lon="76.9364638"/>
+    <nd ref="2071931632"/>
+    <nd ref="2071931678"/>
+    <nd ref="2071931680"/>
+    <nd ref="2071931683"/>
+    <nd ref="2071931632"/>
+    <tag k="addr:housenumber" v="71"/>
+    <tag k="addr:street" v="улица Маркова"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="hospital"/>
+    <tag k="building:levels" v="4"/>
+    <tag k="contact:website" v="http://www.cim.kz/"/>
+    <tag k="name" v="Center of Israeli Medecine (CIM)"/>
+  </way>
+  <way id="206493548">
+    <center lat="43.2214607" lon="76.8987664"/>
+    <nd ref="2165034213"/>
+    <nd ref="3122854763"/>
+    <nd ref="3122854761"/>
+    <nd ref="2165034209"/>
+    <nd ref="2165043326"/>
+    <nd ref="2165043321"/>
+    <nd ref="2165043330"/>
+    <nd ref="2165043324"/>
+    <nd ref="3122854803"/>
+    <nd ref="2165043322"/>
+    <nd ref="2165034208"/>
+    <nd ref="11107040226"/>
+    <nd ref="2165034211"/>
+    <nd ref="11107040227"/>
+    <nd ref="3122854744"/>
+    <nd ref="2165034212"/>
+    <nd ref="2165034210"/>
+    <nd ref="2165034213"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="barrier" v="fence"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Перинатология және балалар кардиохирургиясы орталығы"/>
+    <tag k="name:en" v="Center for Perinatology and Pediatric Cardiac Surgery"/>
+    <tag k="name:ru" v="Центр перинатологии и детской кардиохирургии"/>
+    <tag k="short_name" v="ЦПиДК"/>
+  </way>
+  <way id="206495547">
+    <center lat="43.2214905" lon="76.8974244"/>
+    <nd ref="2165045413"/>
+    <nd ref="2165045418"/>
+    <nd ref="2417816202"/>
+    <nd ref="2417816201"/>
+    <nd ref="2417816199"/>
+    <nd ref="2417816196"/>
+    <nd ref="2417816193"/>
+    <nd ref="2417816191"/>
+    <nd ref="2417816187"/>
+    <nd ref="2417816189"/>
+    <nd ref="2165045416"/>
+    <nd ref="2165045414"/>
+    <nd ref="2417816185"/>
+    <nd ref="2417816186"/>
+    <nd ref="2417816190"/>
+    <nd ref="2417816192"/>
+    <nd ref="2165045413"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="206"/>
+    <tag k="addr:street" v="Ермек Серкебаев даңғылы"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="hospital"/>
+    <tag k="building:levels" v="4"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Городская поликлиника №17"/>
+  </way>
+  <way id="246180562">
+    <center lat="43.2422351" lon="76.8888607"/>
+    <nd ref="2532529118"/>
+    <nd ref="2532529119"/>
+    <nd ref="2532529117"/>
+    <nd ref="2532529116"/>
+    <nd ref="2532529118"/>
+    <tag k="addr:housenumber" v="31/1"/>
+    <tag k="addr:street" v="Розыбакиев көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="name" v="Тау Сункар"/>
+  </way>
+  <way id="247698490">
+    <center lat="43.2145297" lon="76.9638102"/>
+    <nd ref="2545626604"/>
+    <nd ref="13420609765"/>
+    <nd ref="2545626588"/>
+    <nd ref="12475349938"/>
+    <nd ref="12475349937"/>
+    <nd ref="13417509858"/>
+    <nd ref="13417509857"/>
+    <nd ref="2545626558"/>
+    <nd ref="13635137576"/>
+    <nd ref="12475349991"/>
+    <nd ref="13420571083"/>
+    <nd ref="2545626303"/>
+    <nd ref="13420609762"/>
+    <nd ref="12475349977"/>
+    <nd ref="12475349976"/>
+    <nd ref="2545626477"/>
+    <nd ref="12475349987"/>
+    <nd ref="12475349996"/>
+    <nd ref="13420609767"/>
+    <nd ref="2545626606"/>
+    <nd ref="2545626604"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="barrier" v="fence"/>
+    <tag k="emergency" v="no"/>
+    <tag k="fence_type" v="metal"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="height" v="3"/>
+    <tag k="int_name" v="Akwşerlik jäne gïnekologïya ortalığı"/>
+    <tag k="name" v="Акушерлік және гинекология орталығы"/>
+    <tag k="name:en" v="Center for Obstetrics and Gynecology"/>
+    <tag k="name:kk" v="Акушерлік және гинекология орталығы"/>
+    <tag k="name:ru" v="Центр Акушерства и гинекологии"/>
+  </way>
+  <way id="248978478">
+    <center lat="43.2708463" lon="76.9587420"/>
+    <nd ref="2556842033"/>
+    <nd ref="2556842060"/>
+    <nd ref="2556842069"/>
+    <nd ref="2556842073"/>
+    <nd ref="2556842076"/>
+    <nd ref="2556842071"/>
+    <nd ref="2556842074"/>
+    <nd ref="2556842082"/>
+    <nd ref="2556842085"/>
+    <nd ref="2556842078"/>
+    <nd ref="2556842080"/>
+    <nd ref="2556842044"/>
+    <nd ref="2556842041"/>
+    <nd ref="2556842067"/>
+    <nd ref="2556842065"/>
+    <nd ref="2556842058"/>
+    <nd ref="14180368684"/>
+    <nd ref="14180368662"/>
+    <nd ref="2556842056"/>
+    <nd ref="2556842063"/>
+    <nd ref="2556842061"/>
+    <nd ref="2556842039"/>
+    <nd ref="2556842037"/>
+    <nd ref="2556842054"/>
+    <nd ref="2556842052"/>
+    <nd ref="2556842046"/>
+    <nd ref="14180368661"/>
+    <nd ref="14180368619"/>
+    <nd ref="2556842043"/>
+    <nd ref="2556842050"/>
+    <nd ref="2556842048"/>
+    <nd ref="2556842035"/>
+    <nd ref="2556842033"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="50А"/>
+    <tag k="addr:street" v="Райымбек даңғылы"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="4"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Ішкі аурулар клиникасы"/>
+    <tag k="name:kk" v="Ішкі аурулар клиникасы"/>
+    <tag k="name:ru" v="Клиника внутренних болезней"/>
+  </way>
+  <way id="249722903">
+    <center lat="43.3193111" lon="76.9627734"/>
+    <nd ref="2562933493"/>
+    <nd ref="2562933506"/>
+    <nd ref="10699761725"/>
+    <nd ref="2562933508"/>
+    <nd ref="2562933524"/>
+    <nd ref="2562933522"/>
+    <nd ref="10699761723"/>
+    <nd ref="2562933532"/>
+    <nd ref="2562933536"/>
+    <nd ref="2562933528"/>
+    <nd ref="10699705090"/>
+    <nd ref="2562933526"/>
+    <nd ref="2562933535"/>
+    <nd ref="2562933530"/>
+    <nd ref="10699761724"/>
+    <nd ref="2562933518"/>
+    <nd ref="2562933520"/>
+    <nd ref="2562933514"/>
+    <nd ref="2562933510"/>
+    <nd ref="2562933516"/>
+    <nd ref="2562933512"/>
+    <nd ref="2562933499"/>
+    <nd ref="2562933501"/>
+    <nd ref="2562933500"/>
+    <nd ref="2562933504"/>
+    <nd ref="10699761726"/>
+    <nd ref="2562933498"/>
+    <nd ref="2562933496"/>
+    <nd ref="2562933491"/>
+    <nd ref="2562933487"/>
+    <nd ref="10699705132"/>
+    <nd ref="2562933494"/>
+    <nd ref="2562933495"/>
+    <nd ref="10699705129"/>
+    <nd ref="2562933489"/>
+    <nd ref="2562933493"/>
+    <tag k="addr:housenumber" v="220"/>
+    <tag k="addr:postcode" v="050054"/>
+    <tag k="addr:street" v="улица Папанина"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="building" v="hospital"/>
+    <tag k="email" v="gkb4almaty@med.mail.kz"/>
+    <tag k="emergency" v="yes"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="№4-ші Қалалық Клиникалық Аурухана"/>
+    <tag k="name:kk" v="№4-ші Қалалық Клиникалық Аурухана"/>
+    <tag k="name:ru" v="Городская клиническая больница № 4"/>
+    <tag k="official_name" v="Коммунальное государственное предприятие на праве хозяйственного ведения &quot;Городская клиническая больница No4&quot;"/>
+    <tag k="operator" v="Управление общественного здравоохранения города Алматы"/>
+    <tag k="operator:type" v="public"/>
+    <tag k="phone" v="+7 727 3003642"/>
+    <tag k="ref" v="4"/>
+    <tag k="roof:shape" v="flat"/>
+    <tag k="short_name" v="ГКБ №4"/>
+    <tag k="website" v="https://gkb4.kz/"/>
+  </way>
+  <way id="250114984">
+    <center lat="43.1961984" lon="76.8680760"/>
+    <nd ref="2566231770"/>
+    <nd ref="4147039560"/>
+    <nd ref="2566231781"/>
+    <nd ref="2566231760"/>
+    <nd ref="2566231753"/>
+    <nd ref="2566231770"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="8"/>
+    <tag k="addr:street" v="Мусабаева улица"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="commercial"/>
+    <tag k="building:levels" v="3"/>
+    <tag k="changing_table" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Health City"/>
+    <tag k="operator" v="Health City"/>
+  </way>
+  <way id="250497558">
+    <center lat="43.3055508" lon="76.9232483"/>
+    <nd ref="2569354247"/>
+    <nd ref="2569354248"/>
+    <nd ref="2569354249"/>
+    <nd ref="2569371136"/>
+    <nd ref="2569354247"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="34а"/>
+    <tag k="addr:street" v="Кулагер микрорайон"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Кулагер"/>
+  </way>
+  <way id="253163730">
+    <center lat="43.2340880" lon="76.8795381"/>
+    <nd ref="2591373955"/>
+    <nd ref="2591373956"/>
+    <nd ref="2591373954"/>
+    <nd ref="2591373953"/>
+    <nd ref="2591373955"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="232"/>
+    <tag k="addr:street" v="улица Брусиловского"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="hospital"/>
+    <tag k="building:levels" v="5"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="LS Clinic"/>
+  </way>
+  <way id="260869767">
+    <center lat="43.2201812" lon="76.8655706"/>
+    <nd ref="2664612334"/>
+    <nd ref="301701686"/>
+    <nd ref="2664612333"/>
+    <nd ref="2664612332"/>
+    <nd ref="2664612336"/>
+    <nd ref="12421270041"/>
+    <nd ref="2664612340"/>
+    <nd ref="12421270040"/>
+    <nd ref="2664612355"/>
+    <nd ref="2664612353"/>
+    <nd ref="2664612348"/>
+    <nd ref="2664612334"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="barrier" v="fence"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Поликлиника № 16"/>
+  </way>
+  <way id="262033033">
+    <center lat="43.2211433" lon="76.9007673"/>
+    <nd ref="2676808345"/>
+    <nd ref="12848432624"/>
+    <nd ref="2676808346"/>
+    <nd ref="14419223710"/>
+    <nd ref="14419208400"/>
+    <nd ref="2676808323"/>
+    <nd ref="2676808322"/>
+    <nd ref="2676808345"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="barrier" v="fence"/>
+    <tag k="emergency" v="yes"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="healthcare:speciality" v="paediatrics"/>
+  </way>
+  <way id="277666585">
+    <center lat="43.2294296" lon="76.8016917"/>
+    <nd ref="2821520057"/>
+    <nd ref="2821520058"/>
+    <nd ref="2842210435"/>
+    <nd ref="2842210436"/>
+    <nd ref="2842210437"/>
+    <nd ref="2842210438"/>
+    <nd ref="2821520059"/>
+    <nd ref="2821520060"/>
+    <nd ref="2821520057"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="№1 Қалалық клиникалық ауруханасының перитонеалдық орталығы"/>
+    <tag k="name:ru" v="Перитональный центр Городская Клиническая"/>
+    <tag k="website" v="http://agkb1.kz/index.php/ru/"/>
+  </way>
+  <way id="277666586">
+    <center lat="43.2321736" lon="76.7998407"/>
+    <nd ref="2821520061"/>
+    <nd ref="4418237476"/>
+    <nd ref="2821520062"/>
+    <nd ref="2842210426"/>
+    <nd ref="2842210434"/>
+    <nd ref="2842210433"/>
+    <nd ref="2842210432"/>
+    <nd ref="2842210431"/>
+    <nd ref="2842210430"/>
+    <nd ref="2842210429"/>
+    <nd ref="2842210427"/>
+    <nd ref="2842210428"/>
+    <nd ref="2842210425"/>
+    <nd ref="2821520063"/>
+    <nd ref="2821520064"/>
+    <nd ref="2821520065"/>
+    <nd ref="2821520066"/>
+    <nd ref="2821520061"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Городская Клиническая Больница №7"/>
+    <tag k="website" v="https://www.gkb7.kz/ru/"/>
+  </way>
+  <way id="285609930">
+    <center lat="43.2646834" lon="76.9651676"/>
+    <nd ref="2892781573"/>
+    <nd ref="13394826711"/>
+    <nd ref="2892781570"/>
+    <nd ref="11847353052"/>
+    <nd ref="2892781571"/>
+    <nd ref="2892781572"/>
+    <nd ref="13394826748"/>
+    <nd ref="2892781575"/>
+    <nd ref="13394826718"/>
+    <nd ref="2892781574"/>
+    <nd ref="2892781573"/>
+    <tag k="addr:housenumber" v="10"/>
+    <tag k="addr:street" v="Мақатаев көшесі"/>
+    <tag k="alt_name" v="Городской наркологический центр медико-социальной коррекции"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="barrier" v="fence"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Қалалық Наркологиялық Орталығы"/>
+    <tag k="name:en" v="City Narcology Center"/>
+    <tag k="name:ru" v="Городской наркологический центр"/>
+  </way>
+  <way id="285937121">
+    <center lat="43.1798214" lon="76.8137429"/>
+    <nd ref="2895768277"/>
+    <nd ref="2895768278"/>
+    <nd ref="10792388012"/>
+    <nd ref="10797323843"/>
+    <nd ref="6517455374"/>
+    <nd ref="2476500718"/>
+    <nd ref="10792388047"/>
+    <nd ref="6517455378"/>
+    <nd ref="10792388046"/>
+    <nd ref="10792388048"/>
+    <nd ref="6517455379"/>
+    <nd ref="10792388028"/>
+    <nd ref="2895768279"/>
+    <nd ref="2895768280"/>
+    <nd ref="10792388029"/>
+    <nd ref="10792388027"/>
+    <nd ref="10792388026"/>
+    <nd ref="10792388025"/>
+    <nd ref="2895768281"/>
+    <nd ref="6439846686"/>
+    <nd ref="2895768282"/>
+    <nd ref="2895768283"/>
+    <nd ref="6439846688"/>
+    <nd ref="10792388030"/>
+    <nd ref="10792388031"/>
+    <nd ref="6439846689"/>
+    <nd ref="10802319991"/>
+    <nd ref="10792388042"/>
+    <nd ref="2895768284"/>
+    <nd ref="2895768285"/>
+    <nd ref="10792388043"/>
+    <nd ref="10792388044"/>
+    <nd ref="10792388045"/>
+    <nd ref="2895768286"/>
+    <nd ref="2895768277"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:district" v="Тастыбулак"/>
+    <tag k="addr:housenumber" v="1Е"/>
+    <tag k="addr:street" v="пос. Тастыбулак, Жандосова"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Республиканская детская клиническая больница, КазНМУ имени С.Д. Асфендиярова"/>
+  </way>
+  <way id="285937857">
+    <center lat="43.3268212" lon="76.9507947"/>
+    <nd ref="2895775741"/>
+    <nd ref="2895775742"/>
+    <nd ref="2895775743"/>
+    <nd ref="2895775744"/>
+    <nd ref="2895775741"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="36"/>
+    <tag k="addr:postcode" v="050011"/>
+    <tag k="addr:street" v="улица Акан Серэ"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+  </way>
+  <way id="285938423">
+    <center lat="43.2828497" lon="76.9908590"/>
+    <nd ref="2895781507"/>
+    <nd ref="2895781508"/>
+    <nd ref="2895781509"/>
+    <nd ref="2895781510"/>
+    <nd ref="2895781511"/>
+    <nd ref="2895781512"/>
+    <nd ref="2895781513"/>
+    <nd ref="2895781514"/>
+    <nd ref="2895781507"/>
+    <tag k="addr:housenumber" v="83"/>
+    <tag k="addr:postcode" v="050019"/>
+    <tag k="addr:street" v="улица Демченко"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="emergency" v="yes"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Областная больница"/>
+    <tag k="official_name" v="Алматинская многопрофильная клиническая больница"/>
+  </way>
+  <way id="287866057">
+    <center lat="43.2245490" lon="76.8273503"/>
+    <nd ref="2914314566"/>
+    <nd ref="2914314567"/>
+    <nd ref="2914314568"/>
+    <nd ref="2914314569"/>
+    <nd ref="2914314570"/>
+    <nd ref="2914314571"/>
+    <nd ref="2914314572"/>
+    <nd ref="2914314573"/>
+    <nd ref="2914314574"/>
+    <nd ref="2914314575"/>
+    <nd ref="2914314576"/>
+    <nd ref="2914314577"/>
+    <nd ref="2914314579"/>
+    <nd ref="2914314578"/>
+    <nd ref="2914314580"/>
+    <nd ref="12901543366"/>
+    <nd ref="2914314583"/>
+    <nd ref="2914314584"/>
+    <nd ref="2914314585"/>
+    <nd ref="2914314566"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="17"/>
+    <tag k="addr:street" v="улица Жайдарман"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Городская поликлиника №15"/>
+  </way>
+  <way id="292928751">
+    <center lat="43.2199327" lon="76.8027118"/>
+    <nd ref="2964788698"/>
+    <nd ref="2964788697"/>
+    <nd ref="2964788699"/>
+    <nd ref="2964788700"/>
+    <nd ref="2964788698"/>
+    <tag k="addr:housenumber" v="28"/>
+    <tag k="addr:street" v="Латиф Қыдырбеков көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="2"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Поликлиника №18"/>
+    <tag k="ref" v="18"/>
+  </way>
+  <way id="306268538">
+    <center lat="43.2608187" lon="76.9523500"/>
+    <nd ref="3111335495"/>
+    <nd ref="13450723669"/>
+    <nd ref="13450723635"/>
+    <nd ref="13450723652"/>
+    <nd ref="3111335498"/>
+    <nd ref="13450723650"/>
+    <nd ref="13450723655"/>
+    <nd ref="3111335497"/>
+    <nd ref="13450723653"/>
+    <nd ref="13450723633"/>
+    <nd ref="13450723658"/>
+    <nd ref="3111335493"/>
+    <nd ref="13450723662"/>
+    <nd ref="3111335494"/>
+    <nd ref="13450723668"/>
+    <nd ref="3111335495"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="barrier" v="fence"/>
+    <tag k="emergency" v="yes"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="№1 Қалалық Емхана"/>
+    <tag k="name:en" v="City Polyclinic №1"/>
+    <tag k="name:kk" v="№1 Қалалық Емхана"/>
+    <tag k="name:ru" v="Городская поликлиника №1"/>
+    <tag k="operator" v="ҚР ДСМ"/>
+    <tag k="operator:type" v="public"/>
+  </way>
+  <way id="367825906">
+    <center lat="43.2299249" lon="76.9573942"/>
+    <nd ref="3717031074"/>
+    <nd ref="13436289191"/>
+    <nd ref="3717031075"/>
+    <nd ref="13436289192"/>
+    <nd ref="3717032350"/>
+    <nd ref="3717031076"/>
+    <nd ref="3717031077"/>
+    <nd ref="3717031074"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="95\4"/>
+    <tag k="addr:postcode" v="050059"/>
+    <tag k="addr:street" v="Снегин көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="1"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="roof:colour" v="#c4c4c4"/>
+  </way>
+  <way id="375091212">
+    <center lat="43.2491356" lon="76.9053075"/>
+    <nd ref="3784794574"/>
+    <nd ref="3784794575"/>
+    <nd ref="3784794576"/>
+    <nd ref="3784794577"/>
+    <nd ref="3784794574"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Центр молекулярной медицины"/>
+    <tag k="name:en" v="Центр молекулярной медицины"/>
+  </way>
+  <way id="375237680">
+    <center lat="43.2455276" lon="76.9629901"/>
+    <nd ref="3786226922"/>
+    <nd ref="12828173714"/>
+    <nd ref="12828136992"/>
+    <nd ref="3786226920"/>
+    <nd ref="12828041794"/>
+    <nd ref="3786226904"/>
+    <nd ref="3786226902"/>
+    <nd ref="3786226901"/>
+    <nd ref="14414875853"/>
+    <nd ref="12828173804"/>
+    <nd ref="3786226900"/>
+    <nd ref="2591206928"/>
+    <nd ref="2591206938"/>
+    <nd ref="3786226910"/>
+    <nd ref="3786226911"/>
+    <nd ref="3786226919"/>
+    <nd ref="12828173771"/>
+    <nd ref="12828173724"/>
+    <nd ref="3786226924"/>
+    <nd ref="3786226923"/>
+    <nd ref="3786226922"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="barrier" v="fence"/>
+    <tag k="description:ru" v="Национальный центр проблем туберкулеза"/>
+    <tag k="emergency" v="no"/>
+    <tag k="fence_type" v="concrete"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Ұлттық фтизиопульмонология орталығы"/>
+    <tag k="name:en" v="National Center for Tuberculosis Problems"/>
+    <tag k="name:kk" v="Ұлттық фтизиопульмонология орталығы"/>
+    <tag k="name:ru" v="Национальный научный центр физиопульмонологии МЗ РК"/>
+    <tag k="website" v="https://www.nncf.kz/"/>
+  </way>
+  <way id="377844605">
+    <center lat="43.2015624" lon="76.8768171"/>
+    <nd ref="3812481125"/>
+    <nd ref="3812481136"/>
+    <nd ref="3812481126"/>
+    <nd ref="3812481127"/>
+    <nd ref="3812481128"/>
+    <nd ref="3812481129"/>
+    <nd ref="3812481130"/>
+    <nd ref="3812481131"/>
+    <nd ref="3812481132"/>
+    <nd ref="3812481125"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="barrier" v="fence"/>
+  </way>
+  <way id="579599867">
+    <center lat="43.3198942" lon="76.9637084"/>
+    <nd ref="5550496370"/>
+    <nd ref="5550496369"/>
+    <nd ref="5550496368"/>
+    <nd ref="5550496367"/>
+    <nd ref="5550496366"/>
+    <nd ref="5550496365"/>
+    <nd ref="2562933539"/>
+    <nd ref="5550496364"/>
+    <nd ref="5550496370"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Городская поликлиника № 19"/>
+    <tag k="roof:shape" v="hipped"/>
+  </way>
+  <way id="749434843">
+    <center lat="43.2105061" lon="76.8706502"/>
+    <nd ref="7008264081"/>
+    <nd ref="11211481935"/>
+    <nd ref="12056826846"/>
+    <nd ref="12056830982"/>
+    <nd ref="12056826865"/>
+    <nd ref="7008264078"/>
+    <nd ref="12056826867"/>
+    <nd ref="12056830985"/>
+    <nd ref="12056826868"/>
+    <nd ref="12056826851"/>
+    <nd ref="12056830972"/>
+    <nd ref="7008264079"/>
+    <nd ref="11211481934"/>
+    <nd ref="7008264080"/>
+    <nd ref="12056830971"/>
+    <nd ref="12056830973"/>
+    <nd ref="11374868395"/>
+    <nd ref="12141527817"/>
+    <nd ref="12056830976"/>
+    <nd ref="11211749737"/>
+    <nd ref="11211481936"/>
+    <nd ref="12056830979"/>
+    <nd ref="12056830980"/>
+    <nd ref="7008264081"/>
+    <tag k="addr:city" v="Almaty"/>
+    <tag k="addr:housenumber" v="46/1"/>
+    <tag k="addr:postcode" v="050042"/>
+    <tag k="addr:street" v="улица Щепкина"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="8"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="height" v="32"/>
+    <tag k="name" v="Рахат"/>
+  </way>
+  <way id="837925119">
+    <center lat="43.2812557" lon="76.8248772"/>
+    <nd ref="7820698423"/>
+    <nd ref="7820698424"/>
+    <nd ref="7820698425"/>
+    <nd ref="7820698426"/>
+    <nd ref="7820698423"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="371/3"/>
+    <tag k="addr:street" v="Зердели микрорайон"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Поликлиника №29"/>
+    <tag k="ref" v="29"/>
+  </way>
+  <way id="949600524">
+    <center lat="43.2467833" lon="76.8942614"/>
+    <nd ref="8790999527"/>
+    <nd ref="8790999528"/>
+    <nd ref="8790999529"/>
+    <nd ref="8790999530"/>
+    <nd ref="13606936398"/>
+    <nd ref="8790999527"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="50"/>
+    <tag k="addr:postcode" v="050009"/>
+    <tag k="addr:street" v="Гагарин даңғылы"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="commercial"/>
+    <tag k="building:levels" v="5"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="wheelchair" v="yes"/>
+  </way>
+  <way id="949609059">
+    <center lat="43.2419838" lon="76.8947783"/>
+    <nd ref="8791089226"/>
+    <nd ref="8791089227"/>
+    <nd ref="8791089228"/>
+    <nd ref="8791089229"/>
+    <nd ref="8791089226"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="82"/>
+    <tag k="addr:street" v="Гагарин даңғылы"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+  </way>
+  <way id="1020629787">
+    <center lat="43.2812299" lon="76.8248954"/>
+    <nd ref="9413481378"/>
+    <nd ref="9413481379"/>
+    <nd ref="9413481380"/>
+    <nd ref="9413481381"/>
+    <nd ref="9413481382"/>
+    <nd ref="9413481383"/>
+    <nd ref="9413481384"/>
+    <nd ref="9413481385"/>
+    <nd ref="9413481378"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+  </way>
+  <way id="1067545412">
+    <center lat="43.2994729" lon="76.8180453"/>
+    <nd ref="9801214009"/>
+    <nd ref="9801214010"/>
+    <nd ref="9801214011"/>
+    <nd ref="9801214012"/>
+    <nd ref="9801214009"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="healthcare:speciality" v="infectious_diseases"/>
+    <tag k="int_name" v="Juqpalı awrwlar awrwxanası"/>
+    <tag k="name" v="Жұқпалы аурулар ауруханасы"/>
+    <tag k="name:en" v="Infectious diseases hospital"/>
+    <tag k="name:kk" v="Жұқпалы аурулар ауруханасы"/>
+    <tag k="name:ru" v="Инфекционная  больница"/>
+  </way>
+  <way id="1150190930">
+    <center lat="43.3196222" lon="76.9624544"/>
+    <nd ref="10699761727"/>
+    <nd ref="10699767101"/>
+    <nd ref="10699761728"/>
+    <nd ref="10699761729"/>
+    <nd ref="10699761730"/>
+    <nd ref="10699761731"/>
+    <nd ref="10699761732"/>
+    <nd ref="10699761733"/>
+    <nd ref="10699761734"/>
+    <nd ref="10699767097"/>
+    <nd ref="10699761735"/>
+    <nd ref="10699761736"/>
+    <nd ref="10699761737"/>
+    <nd ref="10699761738"/>
+    <nd ref="10699761739"/>
+    <nd ref="10699705127"/>
+    <nd ref="10699704882"/>
+    <nd ref="13103732046"/>
+    <nd ref="10699704884"/>
+    <nd ref="10699705239"/>
+    <nd ref="10699705238"/>
+    <nd ref="10699705237"/>
+    <nd ref="10699705218"/>
+    <nd ref="10699705219"/>
+    <nd ref="10699705138"/>
+    <nd ref="10699705139"/>
+    <nd ref="10699705140"/>
+    <nd ref="10699761740"/>
+    <nd ref="10699761741"/>
+    <nd ref="10699761742"/>
+    <nd ref="10699767100"/>
+    <nd ref="10699761743"/>
+    <nd ref="12955993742"/>
+    <nd ref="10699761727"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+  </way>
+  <way id="1167706140">
+    <center lat="43.2613325" lon="76.8061130"/>
+    <nd ref="9425397800"/>
+    <nd ref="9425397809"/>
+    <nd ref="9425397808"/>
+    <nd ref="9425397807"/>
+    <nd ref="9425397806"/>
+    <nd ref="12190169293"/>
+    <nd ref="9425397804"/>
+    <nd ref="12190169250"/>
+    <nd ref="9425397803"/>
+    <nd ref="9425397802"/>
+    <nd ref="9425397801"/>
+    <nd ref="9425397800"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="healthcare:speciality" v="infectious_diseases"/>
+    <tag k="name" v="Жұқпалы аурулардың ұлттық ғылыми орталығы"/>
+    <tag k="name:ru" v="Национальный научный центр инфекционных болезней"/>
+  </way>
+  <way id="1168291599">
+    <center lat="43.3194285" lon="76.8317648"/>
+    <nd ref="10865136802"/>
+    <nd ref="10865136803"/>
+    <nd ref="10865136804"/>
+    <nd ref="10865152505"/>
+    <nd ref="10865136802"/>
+    <tag k="addr:housenumber" v="2 Б"/>
+    <tag k="addr:street" v="Индустриальная улица"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="emergency" v="yes"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="СМП №12"/>
+    <tag k="website" v="https://ssmp-almaty.kz/index.php?lang=ru"/>
+  </way>
+  <way id="1185789301">
+    <center lat="43.2472567" lon="76.9455788"/>
+    <nd ref="11014556068"/>
+    <nd ref="13584769943"/>
+    <nd ref="13584769940"/>
+    <nd ref="13584769993"/>
+    <nd ref="11014556067"/>
+    <nd ref="650386477"/>
+    <nd ref="13584769931"/>
+    <nd ref="11014556095"/>
+    <nd ref="11014556094"/>
+    <nd ref="11010383059"/>
+    <nd ref="13584769968"/>
+    <nd ref="11014556093"/>
+    <nd ref="10968164698"/>
+    <nd ref="11014556088"/>
+    <nd ref="11014556087"/>
+    <nd ref="11014556090"/>
+    <nd ref="11014556089"/>
+    <nd ref="11014556078"/>
+    <nd ref="13584770101"/>
+    <nd ref="13584770003"/>
+    <nd ref="13584770107"/>
+    <nd ref="11014556077"/>
+    <nd ref="11014556076"/>
+    <nd ref="11014556075"/>
+    <nd ref="13584770011"/>
+    <nd ref="11014556074"/>
+    <nd ref="11014556073"/>
+    <nd ref="13584770010"/>
+    <nd ref="11014556071"/>
+    <nd ref="11014556072"/>
+    <nd ref="11014556068"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:place" v="139"/>
+    <tag k="addr:street" v="Панфилов көшесі"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="check_date" v="2024-12-14"/>
+    <tag k="contact:email" v="sovminka@gmail.com"/>
+    <tag k="contact:phone" v="+7 727 2610450"/>
+    <tag k="contact:website" v="https://snh.kz/"/>
+    <tag k="emergency" v="yes"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="ҚР Президенті Әкімшілігінің Медициналық орталығының Ұлттық госпиталі"/>
+    <tag k="name:kk" v="ҚР Президенті Әкімшілігінің Медициналық орталығының Ұлттық госпиталі"/>
+    <tag k="name:ru" v="Национальный госпиталь медицинского центра Управления делами Президента РК"/>
+    <tag k="opening_hours" v="Mo- 08:00-22:00"/>
+    <tag k="operator" v="АК «Орталық клиникалық аурухана»"/>
+    <tag k="operator:kk" v="АК «Орталық клиникалық аурухана»"/>
+    <tag k="operator:ru" v="АО «Центральная клиническая больница»"/>
+    <tag k="operator:type" v="government"/>
+    <tag k="phone" v="+77273384310"/>
+  </way>
+  <way id="1193833604">
+    <center lat="43.3192915" lon="76.9815190"/>
+    <nd ref="11081745045"/>
+    <nd ref="11081745033"/>
+    <nd ref="11081745044"/>
+    <nd ref="14080126272"/>
+    <nd ref="11081745043"/>
+    <nd ref="11081745042"/>
+    <nd ref="11081745041"/>
+    <nd ref="14080126260"/>
+    <nd ref="11081745030"/>
+    <nd ref="11081745021"/>
+    <nd ref="11081745027"/>
+    <nd ref="11081745035"/>
+    <nd ref="11081745045"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="barrier" v="wall"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="№28-ші Емхана"/>
+    <tag k="name:ru" v="Поликлиника №28"/>
+  </way>
+  <way id="1204499721">
+    <center lat="43.2357657" lon="76.9127572"/>
+    <nd ref="2991103968"/>
+    <nd ref="14416143340"/>
+    <nd ref="3605629488"/>
+    <nd ref="3605629491"/>
+    <nd ref="3605629484"/>
+    <nd ref="3605629483"/>
+    <nd ref="3605629482"/>
+    <nd ref="3605629481"/>
+    <nd ref="3605629480"/>
+    <nd ref="2592868260"/>
+    <nd ref="2592868262"/>
+    <nd ref="2592868267"/>
+    <nd ref="2991103966"/>
+    <nd ref="2991103965"/>
+    <nd ref="11163562793"/>
+    <nd ref="11163562794"/>
+    <nd ref="11163562802"/>
+    <nd ref="11163562782"/>
+    <nd ref="2991103968"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name:kk" v="Қалалық паллиативті көмек орталығы"/>
+    <tag k="name:ru" v="Городской центр паллиативной помощи"/>
+  </way>
+  <way id="1229046594">
+    <center lat="43.2199963" lon="76.8027330"/>
+    <nd ref="11397810253"/>
+    <nd ref="11397810254"/>
+    <nd ref="11397810255"/>
+    <nd ref="11397810256"/>
+    <nd ref="11397810253"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+  </way>
+  <way id="1255304433">
+    <center lat="43.3130254" lon="76.9920048"/>
+    <nd ref="11669477798"/>
+    <nd ref="12814060575"/>
+    <nd ref="11669477797"/>
+    <nd ref="11669477796"/>
+    <nd ref="11669477795"/>
+    <nd ref="11669477798"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="1а"/>
+    <tag k="addr:street" v="Улица Коримдик"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+  </way>
+  <way id="1423855813">
+    <center lat="43.2755789" lon="76.9819842"/>
+    <nd ref="1669935692"/>
+    <nd ref="1669935685"/>
+    <nd ref="13086613760"/>
+    <nd ref="13086613746"/>
+    <nd ref="13086613745"/>
+    <nd ref="14424290813"/>
+    <nd ref="13086613744"/>
+    <nd ref="13086613759"/>
+    <nd ref="13086613755"/>
+    <nd ref="13086613743"/>
+    <nd ref="13086613742"/>
+    <nd ref="14424290814"/>
+    <nd ref="13086613747"/>
+    <nd ref="13086613748"/>
+    <nd ref="13086613741"/>
+    <nd ref="13086613740"/>
+    <nd ref="13086613739"/>
+    <nd ref="1669935695"/>
+    <nd ref="1669935692"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+  </way>
+  <way id="1458229088">
+    <center lat="43.2270183" lon="76.9625970"/>
+    <nd ref="13373506121"/>
+    <nd ref="13373506122"/>
+    <nd ref="13373506253"/>
+    <nd ref="13373506268"/>
+    <nd ref="13373506123"/>
+    <nd ref="13373506124"/>
+    <nd ref="13373506272"/>
+    <nd ref="13373506277"/>
+    <nd ref="13373506125"/>
+    <nd ref="13373506287"/>
+    <nd ref="13373506205"/>
+    <nd ref="13373506330"/>
+    <nd ref="13373506126"/>
+    <nd ref="13373506357"/>
+    <nd ref="13373506127"/>
+    <nd ref="13373506133"/>
+    <nd ref="10694245127"/>
+    <nd ref="10694245129"/>
+    <nd ref="13373506128"/>
+    <nd ref="13373506129"/>
+    <nd ref="13373506316"/>
+    <nd ref="13373506331"/>
+    <nd ref="13373506315"/>
+    <nd ref="13373506130"/>
+    <nd ref="13373506313"/>
+    <nd ref="13373506339"/>
+    <nd ref="13373506336"/>
+    <nd ref="13373506247"/>
+    <nd ref="13373506121"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Қалалық №5 Клиникалық Аурухана"/>
+    <tag k="name:ru" v="Городская Клиническая Больница №5"/>
+  </way>
+  <way id="1458466116">
+    <center lat="43.2398579" lon="76.9608133"/>
+    <nd ref="13375804401"/>
+    <nd ref="13375804402"/>
+    <nd ref="13375804403"/>
+    <nd ref="13375804404"/>
+    <nd ref="13375804401"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="11"/>
+    <tag k="addr:street" v="Луганский көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="2"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="height" v="8"/>
+    <tag k="name" v="Кенгуру"/>
+    <tag k="roof:colour" v="#50525e"/>
+    <tag k="roof:height" v="2"/>
+    <tag k="roof:shape" v="hipped"/>
+  </way>
+  <way id="1463871423">
+    <center lat="43.2203223" lon="76.9585003"/>
+    <nd ref="2465870742"/>
+    <nd ref="2413935766"/>
+    <nd ref="2413935746"/>
+    <nd ref="2413935752"/>
+    <nd ref="2413935758"/>
+    <nd ref="2413935754"/>
+    <nd ref="2413935750"/>
+    <nd ref="2413935757"/>
+    <nd ref="2413935742"/>
+    <nd ref="2465870762"/>
+    <nd ref="2465870836"/>
+    <nd ref="2465870835"/>
+    <nd ref="2465870837"/>
+    <nd ref="2465870838"/>
+    <nd ref="2465870840"/>
+    <nd ref="13428126211"/>
+    <nd ref="2465870843"/>
+    <nd ref="13428126217"/>
+    <nd ref="2465870829"/>
+    <nd ref="2465870820"/>
+    <nd ref="13428126215"/>
+    <nd ref="2465870824"/>
+    <nd ref="13428126214"/>
+    <nd ref="13428126107"/>
+    <nd ref="2465870816"/>
+    <nd ref="2465870812"/>
+    <nd ref="2465870802"/>
+    <nd ref="2465870742"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+  </way>
+  <way id="1475278400">
+    <center lat="43.2470036" lon="76.8941670"/>
+    <nd ref="13534364237"/>
+    <nd ref="13534364238"/>
+    <nd ref="13534364239"/>
+    <nd ref="13534364240"/>
+    <nd ref="13606936393"/>
+    <nd ref="13534364237"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="46"/>
+    <tag k="addr:postcode" v="050009"/>
+    <tag k="addr:street" v="проспект Гагарина"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="healthcare:speciality" v="ophthalmology;neurology;otolaryngology"/>
+  </way>
+  <way id="1478774559">
+    <center lat="43.2460535" lon="76.9465682"/>
+    <nd ref="12862454397"/>
+    <nd ref="12862454396"/>
+    <nd ref="12862454400"/>
+    <nd ref="12862467701"/>
+    <nd ref="12862467702"/>
+    <nd ref="12862467703"/>
+    <nd ref="652663601"/>
+    <nd ref="652663599"/>
+    <nd ref="652663605"/>
+    <nd ref="12862454397"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:housenumber" v="138"/>
+    <tag k="addr:street" v="Панфилов көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="ҚР Президенті Әкімшілігінің Медициналық орталығының Ұлттық госпиталі"/>
+    <tag k="name:ru" v="Национальный госпиталь медицинского центра Управления делами Президента РК"/>
+  </way>
+  <way id="1481112693">
+    <center lat="43.2467126" lon="76.9436802"/>
+    <nd ref="10692352433"/>
+    <nd ref="13584755744"/>
+    <nd ref="11014507365"/>
+    <nd ref="13584755745"/>
+    <nd ref="13584755782"/>
+    <nd ref="13584755746"/>
+    <nd ref="14308710995"/>
+    <nd ref="2591206946"/>
+    <nd ref="2591206947"/>
+    <nd ref="13584755800"/>
+    <nd ref="13584755790"/>
+    <nd ref="13584755789"/>
+    <nd ref="14308710992"/>
+    <nd ref="650386275"/>
+    <nd ref="13584755776"/>
+    <nd ref="650386271"/>
+    <nd ref="13584769905"/>
+    <nd ref="13584769904"/>
+    <nd ref="10692352433"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="ҚР Президенті Әкімшілігінің Медициналық орталығының Ұлттық госпиталі"/>
+    <tag k="name:kk" v="ҚР Президенті Әкімшілігінің Медициналық орталығының Ұлттық госпиталі"/>
+    <tag k="name:ru" v="Национальный госпиталь медицинского центра Управления делами Президента РК"/>
+  </way>
+  <way id="1512102127">
+    <center lat="43.2324562" lon="76.9107960"/>
+    <nd ref="655139310"/>
+    <nd ref="11072394618"/>
+    <nd ref="13818237363"/>
+    <nd ref="12337915555"/>
+    <nd ref="12337915557"/>
+    <nd ref="12337915558"/>
+    <nd ref="12337915559"/>
+    <nd ref="13818237368"/>
+    <nd ref="12337915573"/>
+    <nd ref="12337915572"/>
+    <nd ref="12337915578"/>
+    <nd ref="12337915574"/>
+    <nd ref="12337915576"/>
+    <nd ref="12337915575"/>
+    <nd ref="12337915577"/>
+    <nd ref="12337915566"/>
+    <nd ref="12337915564"/>
+    <nd ref="12337915501"/>
+    <nd ref="655139307"/>
+    <nd ref="655139310"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Балаларға шұғыл медициналық көмек көрсету орталығы"/>
+    <tag k="name:kk" v="Балаларға шұғыл медициналық көмек көрсету орталығы"/>
+    <tag k="name:ru" v="Детская городская клиническая больница"/>
+    <tag k="short_name" v="ЦДНПМ"/>
+  </way>
+  <way id="1531361747">
+    <center lat="43.1898432" lon="76.8322774"/>
+    <nd ref="13957306953"/>
+    <nd ref="13957306954"/>
+    <nd ref="13957306955"/>
+    <nd ref="13957306956"/>
+    <nd ref="13957306957"/>
+    <nd ref="13957306953"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Городская поликлиника №26"/>
+  </way>
+  <way id="1545299506">
+    <center lat="43.2327781" lon="76.8879643"/>
+    <nd ref="14055454397"/>
+    <nd ref="14055454398"/>
+    <nd ref="14055454399"/>
+    <nd ref="508417948"/>
+    <nd ref="14055454397"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="roof"/>
+    <tag k="healthcare" v="clinic"/>
+  </way>
+  <way id="1558806966">
+    <center lat="43.2709666" lon="76.9585172"/>
+    <nd ref="14180363592"/>
+    <nd ref="14180368659"/>
+    <nd ref="12438631443"/>
+    <nd ref="14180368660"/>
+    <nd ref="14180368655"/>
+    <nd ref="14180368620"/>
+    <nd ref="14180363593"/>
+    <nd ref="14180368631"/>
+    <nd ref="14180368621"/>
+    <nd ref="14180363598"/>
+    <nd ref="14180368606"/>
+    <nd ref="14180368611"/>
+    <nd ref="14180368616"/>
+    <nd ref="14180363594"/>
+    <nd ref="14180368638"/>
+    <nd ref="7496928979"/>
+    <nd ref="14182408828"/>
+    <nd ref="14180363599"/>
+    <nd ref="14180368602"/>
+    <nd ref="14180363595"/>
+    <nd ref="14180368615"/>
+    <nd ref="14180368698"/>
+    <nd ref="14181191967"/>
+    <nd ref="7496958985"/>
+    <nd ref="7496928984"/>
+    <nd ref="14181191960"/>
+    <nd ref="14180363596"/>
+    <nd ref="14180368695"/>
+    <nd ref="14180368705"/>
+    <nd ref="14180368699"/>
+    <nd ref="14180368701"/>
+    <nd ref="14180363597"/>
+    <nd ref="14180368658"/>
+    <nd ref="14180368700"/>
+    <nd ref="14180363592"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+  </way>
+  <way id="1560067463">
+    <center lat="43.2508639" lon="76.9051145"/>
+    <nd ref="296942757"/>
+    <nd ref="14190938360"/>
+    <nd ref="14190913156"/>
+    <nd ref="14190913157"/>
+    <nd ref="296942764"/>
+    <nd ref="296942757"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="BestClinic"/>
+  </way>
+  <relation id="418087">
+    <center lat="43.2463037" lon="76.9396436"/>
+    <member type="way" ref="51008073" role="outer"/>
+    <member type="way" ref="51268849" role="inner"/>
+    <tag k="addr:city" v="Алматы"/>
+    <tag k="addr:country" v="KZ"/>
+    <tag k="addr:housenumber" v="180"/>
+    <tag k="addr:street" v="Чайковский көшесі"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="3"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Поликлиника КНБ РК"/>
+    <tag k="name:ru" v="Поликлиника Комитета Национальной Безопасности Республики Казахстан"/>
+    <tag k="type" v="multipolygon"/>
+  </relation>
+  <relation id="3925072">
+    <center lat="43.2118554" lon="76.8512355"/>
+    <member type="way" ref="295263639" role="outer"/>
+    <member type="way" ref="295263640" role="outer"/>
+    <tag k="addr:housenumber" v="18"/>
+    <tag k="addr:street" v="Мамыр 2-й микрорайон"/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="name" v="Тау Сункар"/>
+    <tag k="type" v="multipolygon"/>
+  </relation>
+  <relation id="18284083">
+    <center lat="43.2324080" lon="76.9129292"/>
+    <member type="way" ref="1333566894" role="outer"/>
+    <member type="way" ref="1333566870" role="outer"/>
+    <member type="way" ref="1333566871" role="outer"/>
+    <member type="way" ref="1333566869" role="outer"/>
+    <member type="way" ref="1333566872" role="outer"/>
+    <member type="way" ref="1333566873" role="outer"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Балалар жұқпалы аурулар ауруханасы"/>
+    <tag k="name:kk" v="Балалар жұқпалы аурулар ауруханасы"/>
+    <tag k="name:ru" v="Детская инфекционная больница"/>
+    <tag k="type" v="multipolygon"/>
+  </relation>
+  <relation id="18284084">
+    <center lat="43.2317368" lon="76.9127706"/>
+    <member type="way" ref="1333566894" role="outer"/>
+    <member type="way" ref="1333566874" role="outer"/>
+    <member type="way" ref="1333566884" role="outer"/>
+    <member type="way" ref="1333566873" role="outer"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="№12 Емхана"/>
+    <tag k="name:kk" v="№12 Емхана"/>
+    <tag k="name:ru" v="Поликлиника №12"/>
+    <tag k="type" v="multipolygon"/>
+  </relation>
+  <relation id="18284086">
+    <center lat="43.2318551" lon="76.9141898"/>
+    <member type="way" ref="1333566870" role="outer"/>
+    <member type="way" ref="1333566877" role="outer"/>
+    <member type="way" ref="1333566874" role="outer"/>
+    <tag k="amenity" v="hospital"/>
+    <tag k="healthcare" v="hospital"/>
+    <tag k="name" v="Медикалық Орталық"/>
+    <tag k="name:kk" v="Медикалық Орталық"/>
+    <tag k="name:ru" v="Медицинский центр"/>
+    <tag k="type" v="multipolygon"/>
+  </relation>
+  <relation id="21390708">
+    <center lat="43.2707190" lon="76.9565446"/>
+    <member type="way" ref="1558760198" role=""/>
+    <member type="way" ref="250956786" role=""/>
+    <tag k="amenity" v="clinic"/>
+    <tag k="building" v="yes"/>
+    <tag k="healthcare" v="clinic"/>
+    <tag k="name" v="Казахский научный центр дерматологии и инфекционных заболеваний"/>
+    <tag k="type" v="multipolygon"/>
+  </relation>
+
+</osm>

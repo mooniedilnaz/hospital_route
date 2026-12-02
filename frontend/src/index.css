@@ -1,0 +1,74 @@
+@import 'leaflet/dist/leaflet.css';
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  color: #111827;
+  background: #f8fafc;
+}
+
+.app { display: flex; flex-direction: column; height: 100%; }
+
+header {
+  display: flex; align-items: center; gap: 24px;
+  padding: 10px 20px; background: #fff; border-bottom: 1px solid #e5e7eb;
+}
+header h1 { font-size: 18px; margin: 0; }
+header h1 span { font-weight: 400; color: #6b7280; font-size: 14px; margin-left: 8px; }
+header nav { display: flex; gap: 4px; }
+header nav button, .seg button {
+  border: 1px solid #d1d5db; background: #fff; padding: 6px 12px; border-radius: 6px; cursor: pointer; font: inherit;
+}
+header nav button.active, .seg button.active { background: #111827; color: #fff; border-color: #111827; }
+.graph-info { margin-left: auto; color: #6b7280; font-size: 13px; font-variant-numeric: tabular-nums; }
+
+.map-page { flex: 1; display: flex; min-height: 0; }
+aside {
+  width: 360px; flex-shrink: 0; overflow-y: auto; background: #fff; border-right: 1px solid #e5e7eb;
+  padding: 16px; display: flex; flex-direction: column; gap: 16px;
+}
+aside section { display: flex; flex-direction: column; gap: 8px; }
+aside label { font-weight: 600; font-size: 12px; text-transform: uppercase; color: #6b7280; letter-spacing: .03em; }
+aside label.check { text-transform: none; font-weight: 400; font-size: 14px; color: #111827; display: flex; gap: 8px; align-items: center; }
+aside select, aside input[type=number] { font: inherit; padding: 6px 8px; border: 1px solid #d1d5db; border-radius: 6px; }
+aside input[type=number] { width: 64px; }
+.row { display: flex; align-items: center; justify-content: space-between; }
+.seg { display: flex; }
+.seg button { flex: 1; border-radius: 0; }
+.seg button:first-child { border-radius: 6px 0 0 6px; }
+.seg button:last-child { border-radius: 0 6px 6px 0; }
+.hint { color: #6b7280; font-size: 13px; margin: 0; }
+.error { color: #b91c1c; background: #fef2f2; border: 1px solid #fecaca; padding: 8px 12px; border-radius: 6px; }
+.banner { margin: 12px 20px; }
+button.primary { background: #2563eb; color: #fff; border: 0; padding: 8px 12px; border-radius: 6px; cursor: pointer; font: inherit; }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.stats div { background: #f3f4f6; border-radius: 8px; padding: 8px; display: flex; flex-direction: column; }
+.stats b { font-size: 16px; font-variant-numeric: tabular-nums; }
+.stats span { font-size: 11px; color: #6b7280; }
+.results ol { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.results li { border-left: 4px solid; padding: 4px 10px; background: #f9fafb; border-radius: 0 6px 6px 0; }
+.results .name { font-weight: 600; }
+.results .meta { color: #4b5563; font-size: 13px; font-variant-numeric: tabular-nums; }
+.tag { margin-left: 8px; font-size: 11px; background: #fee2e2; color: #991b1b; padding: 1px 6px; border-radius: 10px; }
+
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e5e7eb; }
+th { font-size: 12px; color: #6b7280; font-weight: 600; }
+table.compare { font-size: 13px; }
+
+aside footer { margin-top: auto; font-size: 11px; color: #9ca3af; }
+.map { flex: 1; height: 100%; }
+
+.experiments { flex: 1; overflow-y: auto; padding: 24px 32px; max-width: 1100px; }
+.experiments section { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px 20px; margin-bottom: 20px; }
+.experiments h2 { font-size: 17px; margin: 0 0 8px; }
+.experiments h3 { font-size: 13px; color: #6b7280; margin: 8px 0; font-weight: 600; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 12px; }
+.bars { display: flex; flex-direction: column; gap: 6px; }
+.bar-row { display: grid; grid-template-columns: 150px 1fr 80px; gap: 8px; align-items: center; font-size: 13px; }
+.bar-track { background: #f3f4f6; border-radius: 4px; height: 14px; }
+.bar { height: 100%; border-radius: 4px; }
+.bar-value { text-align: right; font-variant-numeric: tabular-nums; }
